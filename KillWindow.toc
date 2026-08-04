@@ -1,0 +1,16 @@
+﻿## Interface: 20506, 20505, 20504
+## Title: Kill Window
+## Notes: Death-frame rim + countdown on Gladdy kill target when outs are spent.
+## Author: boyaloxer
+## Version: 1.0.0
+## Dependencies: Gladdy
+## SavedVariables: KillWindowDB
+## X-Category: PvP
+## X-License: GPL-2.0
+## X-Former-Name: GoTime
+
+Spells.lua
+Tracker.lua
+Overlay.lua
+Options.lua
+KillWindow.lua
